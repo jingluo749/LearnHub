@@ -1,0 +1,25 @@
+:root {
+  /* 背景和表面 */
+  --bg: #0b1020;
+  --side: #0f1526;
+  --card: #151c2c;
+  --card-2: #1c2538;
+  --line: #263149;
+  /* 文字 */
+  --text: #e8edf7;
+  --text-2: #9aa7bf;
+  --text-3: #8290ab;
+  /* 交互 */
+  --primary: #338ecd;
+  --primary-wash: #142c47;
+  --button: #2370cd;
+  /* 四个象限 */
+  --q1: #e76624;
+  --q2: #338ecd;
+  --q3: #d28e05;
+  --q4: #00a888;
+  /* 状态 */
+  --good: #0aac23;
+  --bad: #dc3c3d;
+}
+
