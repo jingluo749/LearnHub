@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" preserveAspectRatio="xMidYMid slice" role="img" aria-label="夜色中的群山">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14284f"/><stop offset=".55" stop-color="#24508f"/><stop offset="1" stop-color="#5a7fc0"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffe9c4" stop-opacity=".75"/><stop offset="1" stop-color="#ffe9c4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f93cf"/><stop offset="1" stop-color="#42689f"/></linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#37598f"/><stop offset="1" stop-color="#223f6d"/></linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3158"/><stop offset="1" stop-color="#101d38"/></linearGradient>
+  </defs>
+  <rect width="1200" height="150" fill="url(#sky)"/>
+  <circle cx="700" cy="40" r="90" fill="url(#glow)"/><circle cx="700" cy="40" r="15" fill="#fff3da"/>
+  <g fill="#fff" transform="translate(0 8) scale(1 .5)"><circle cx="90" cy="40" r="1.600"/><circle cx="210" cy="72" r="1.200"/><circle cx="330" cy="30" r="1.800"/><circle cx="455" cy="62" r="1.200"/><circle cx="560" cy="26" r="1.500"/><circle cx="690" cy="54" r="1.200"/><circle cx="1050" cy="34" r="1.500"/><circle cx="1130" cy="78" r="1.200"/></g>
+  <g transform="translate(0 6) scale(1 .56)">
+  <path d="M0 190 120 128l70 40 130-92 96 74 88-42 120 78 118-102 104 80 92-50 108 66 84-46 70 40v86H0z" fill="url(#far)"/>
+  <path d="m320 76-34 24 20 8 14-8 16 12 18-10zM742 82l-36 31 22 7 14-9 18 13 16-12z" fill="#e6f0ff" opacity=".85"/>
+  <path d="M0 222l150-54 120 40 150-66 130 62 140-44 150 52 130-58 120 50 110-32v88H0z" fill="url(#mid)"/>
+  <path d="M0 246c160-34 300-30 460-12s300 14 440-6 220-16 300-4v36H0z" fill="url(#near)"/>
+  <g fill="#0e1a33"><path d="m1010 232 12-38 12 38zM1036 234l9-28 9 28zM984 234l8-24 8 24zM150 238l10-32 10 32zM174 240l8-24 8 24z"/></g>
+  </g>
+</svg>
