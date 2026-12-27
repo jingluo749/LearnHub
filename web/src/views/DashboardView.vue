@@ -10,8 +10,8 @@ import StatCard from '@/components/StatCard.vue';
 import NextFocusCard from '@/components/NextFocusCard.vue';
 
 // 给表头的假数据
-const dailyGoal = ref(8)
-const completedTomatoes = ref(7)
+const dailyGoal = ref(4)
+const completedTomatoes = ref(3)
 
 const remainingTomatoes = computed(() =>
   Math.max(dailyGoal.value - completedTomatoes.value, 0)
@@ -65,7 +65,11 @@ interface TaskListItem {
 
 const taskList: TaskListItem[] = [
   { id: 'task-1', done: false, title: '完成番茄钟刷新恢复', plannedPomodoros: 4, completedPomodoros: 2, quadrant: 'q1', quadrantLabel: '重要紧急' },
-  { id: 'task-2', done: true, title: '读书两章', plannedPomodoros: 2, completedPomodoros: 0, quadrant: 'q2', quadrantLabel: '重要不紧急' },
+  { id: 'task-2', done: false, title: '提交操作系统实验报告', plannedPomodoros: 2, completedPomodoros: 1, quadrant: 'q1', quadrantLabel: '重要紧急' },
+  { id: 'task-3', done: false, title: '读《深度工作》第 2 章', plannedPomodoros: 2, completedPomodoros: 0, quadrant: 'q2', quadrantLabel: '重要不紧急' },
+  { id: 'task-4', done: false, title: '回复社团活动邮件', plannedPomodoros: 1, completedPomodoros: 0, quadrant: 'q3', quadrantLabel: '紧急不重要' },
+  { id: 'task-5', done: true, title: '手写 Promise.all', plannedPomodoros: 1, completedPomodoros: 1, quadrant: 'q2', quadrantLabel: '重要不紧急' },
+  { id: 'task-6', done: true, title: '清理桌面文件', plannedPomodoros: 1, completedPomodoros: 0, quadrant: 'q4', quadrantLabel: '不重要不紧急' },
 ]
 
 // 今日打卡的假数据
