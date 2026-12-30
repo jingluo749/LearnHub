@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { Timer } from '@lucide/vue'
+import type { Quadrant } from '@/types/index.ts'
 
-type Quadrant = 'q1' | 'q2' | 'q3' | 'q4'
+// type Quadrant = 'q1' | 'q2' | 'q3' | 'q4'
 
 interface task {
   id: string

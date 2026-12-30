@@ -2,8 +2,9 @@
 import { RouterLink } from 'vue-router';
 import { ChevronRight } from '@lucide/vue';
 import TaskItem from '@/components/TaskItem.vue'
+import type { Quadrant } from '@/types/index.ts'
 
-type Quadrant = 'q1' | 'q2' | 'q3' | 'q4'
+// type Quadrant = 'q1' | 'q2' | 'q3' | 'q4'
 
 interface TaskListItem {
   id: string
