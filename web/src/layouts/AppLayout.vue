@@ -11,6 +11,16 @@ import {
   Sun,
   Bell,
 } from '@lucide/vue'
+import { useAuthStore } from '@/stores/auth'
+import { useRouter } from 'vue-router'
+
+const auth = useAuthStore()
+const router = useRouter()
+
+async function handleLogout() {
+  await auth.logout()
+  router.push('/login')
+}
 </script>
 
 <template>
@@ -88,7 +98,8 @@ import {
           <Sun class="sch-icon" />
           <Bell class="sch-icon" />
           <div class="touxiang"></div>
-          <div>演示账号</div>
+          <div>{{ auth.username || '演示账号' }}</div>
+          <button type="button" @click="handleLogout">退出</button>
         </div>
 
       </header>
