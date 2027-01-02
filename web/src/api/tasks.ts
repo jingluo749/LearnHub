@@ -40,3 +40,8 @@ export async function removeTask(id: string): Promise<void> {
   const nextTasks = tasks.filter((task) => task.id !== id )
   save('tasks', nextTasks)
 }
+
+export async function saveTasks(tasks: Task[]): Promise<void> {
+  await delay()
+  save('tasks', tasks)
+}

@@ -209,5 +209,16 @@ export const useFocusStore = defineStore('focus', () => {
     }
   })
 
-  return { list, loading, error, fetchAll, addSession, mode, running, endAt, pauseLeft, startedAt, taskId, nowTick, left, start, pause, resume, abort, finish, restore }
+  function setMode(nextMode: TimerMode) {
+    if (running.value || pauseLeft.value !== null) return
+
+    mode.value = nextMode
+    endAt.value = null
+    pauseLeft.value = null
+    startedAt.value = null
+    taskId.value = null
+    focusApi.clearTimerState()
+  }
+
+  return { list, loading, error, fetchAll, addSession, mode, running, endAt, pauseLeft, startedAt, taskId, nowTick, left, start, pause, resume, abort, finish, restore, DURATIONS, setMode, }
 })

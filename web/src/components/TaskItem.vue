@@ -18,12 +18,15 @@ defineProps<{
   task: task
 }>()
 
+const emit = defineEmits<{
+  toggle: [id: string]
+}>()
 </script>
 
 <template>
   <section class="taskItem">
     <div class="task-left">
-      <input type="checkbox" :id="task.id" :checked="task.done" />
+      <input type="checkbox" :id="task.id" :checked="task.done" class="task-check" @change="emit('toggle', task.id)" />
       <label :for="task.id" :class="{ done: task.done }">{{ task.title }}</label>
     </div>
     <div class="task-right">
@@ -69,6 +72,41 @@ defineProps<{
   text-decoration: line-through;
   text-decoration-thickness: 2px;
   color: var(--text-3)
+}
+
+.task-check {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  appearance: none;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background-color: transparent;
+  position: relative;
+  cursor: pointer;
+}
+
+.task-check:checked {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.task-check::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 9px;
+  border: solid var(--text);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  opacity: 0;
+}
+
+.task-check:checked::after {
+  opacity: 1;
 }
 
 .task-right {

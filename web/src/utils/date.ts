@@ -45,3 +45,24 @@ export function calcStreak(checkedDates: Set<string>, today: string): number {
 
   return count
 }
+
+export function calcLongestStreak(dates: string[]): number {
+  if (dates.length === 0) return 0
+
+  const sortedDates = [...new Set(dates)].sort()
+  
+  let longest = 1
+  let current = 1
+
+  for (let i = 1; i < sortedDates.length; i++) {
+    if (shiftDays(sortedDates[i - 1], 1) === sortedDates[i]) {
+      current += 1
+    } else {
+      current = 1
+    }
+
+    longest = Math.max(longest, current)
+  }
+
+  return longest
+}

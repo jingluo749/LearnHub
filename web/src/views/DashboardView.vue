@@ -253,7 +253,7 @@ const habitList = computed (() =>
     <!-- 左边区域 -->
     <div class="left-st">
       <NextFocusCard :task="nextFocusTask" class="focuscard" />
-      <TodayTaskList :tasks="taskList" />
+      <TodayTaskList :tasks="taskList" @toggle="taskStore.toggleTask" />
     </div>
     <!-- 右边区域 -->
     <div class="right-st">

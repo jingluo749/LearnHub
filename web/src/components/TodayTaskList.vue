@@ -41,6 +41,7 @@ defineProps <{
         v-for="task in tasks"
         :key="task.id"
         :task="task"
+        @toggle="$emit('toggle', $event)"
       />
     </template>
     <p v-else class="empty">暂无待办</p>
@@ -54,6 +55,7 @@ defineProps <{
   border: 1px solid var(--line);
   border-radius: 12px;
   padding:16px 18px;
+  overflow: hidden;
 }
 
 .title {

@@ -38,3 +38,9 @@ export interface CheckIn {
   date: string
   createdAt: string
 }
+
+export interface TaskFormPayload {
+  title: string
+  quadrant: Quadrant
+  plannedPomodoros: number
+}

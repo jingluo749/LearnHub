@@ -90,5 +90,27 @@ export const useTaskStore = defineStore('tasks', () => {
     }
   }
 
-  return { list, loading, error, fetchAll, addTask, toggleTask, removeTask, }
+  // 拖拽功能
+  let dragSnapshot: Task[] | null = null
+  
+  function startDrag() {
+    error.value = null
+    dragSnapshot = JSON.parse(JSON.stringify(list.value)) as Task[]
+  }
+
+  async function endDrag() {
+    if (!dragSnapshot) return
+
+    const snapshot = dragSnapshot
+    dragSnapshot = null
+
+    try {
+      await taskApi.saveTasks(list.value)
+    } catch {
+      list.value = snapshot
+      error.value = '移动失败'
+    }
+  }
+
+  return { list, loading, error, fetchAll, addTask, toggleTask, removeTask, startDrag, endDrag, }
 })

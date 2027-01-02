@@ -67,6 +67,7 @@ const sortedHabits = computed(() =>
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 16px 18px;
+  overflow: hidden;
 }
 
 .title {
